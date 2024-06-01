@@ -5,5 +5,6 @@ classDiagram
 Org <-- DP: C
 MT
 Doc
-Org <-- Doc: C
+DP <-- Doc: C
+MT <-- Doc: P
 ```

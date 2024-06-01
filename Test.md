@@ -2,9 +2,12 @@
 
 ```mermaid
 classDiagram
-Org <-- DP: C
+Org
+DP
 MT
-Doc
+T
+Org <-- DP: C
 DP <-- Doc: C
 MT <-- Doc: P
+DP <-- Doc: C
 ```

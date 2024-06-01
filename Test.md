@@ -9,5 +9,5 @@ T
 Org <-- DP: C
 DP <-- Doc: C
 MT <-- Doc: P
-DP <-- Doc: C
+Doc <-- T: C
 ```
